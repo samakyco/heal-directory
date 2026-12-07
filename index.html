@@ -11,7 +11,8 @@
     --ink:#1f1a24; --muted:#6b6175; --gray:#9a9aa0;
   }
   *{box-sizing:border-box;min-width:0}
-  html{scroll-padding-top:var(--sp,190px)}
+  html{scroll-padding-top:var(--sp,190px);scrollbar-gutter:stable;overflow-y:scroll}
+  #results{min-height:100vh}
   .sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
   .skip{position:absolute;left:12px;top:-60px;z-index:100;background:#fff;color:var(--purple);font-weight:700;padding:10px 16px;border-radius:8px;border:2px solid var(--purple);text-decoration:none}
   .skip:focus{top:12px}
@@ -135,7 +136,7 @@
   .org{font-weight:700;font-size:15px;color:var(--ink);line-height:1.3}
   .loc{font-size:12.5px;color:var(--muted);margin-top:2px}
   .loc b{font-weight:600;color:#4b4255}
-  .catname{font-size:13.5px;font-weight:600;color:var(--ink)}
+  .catname{font-size:13.5px;font-weight:400;color:var(--purple-mid)}
   .heal{display:inline-block;font-size:11px;font-weight:700;color:#fff;background:var(--purple);border-radius:999px;padding:1px 8px}
   .lnk{display:inline-flex;align-items:center;max-width:100%;gap:4px;text-decoration:none;font-weight:500;font-size:14px;line-height:1.35;color:var(--ink)}
   .lnk:hover{text-decoration:underline}
